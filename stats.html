@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Peter Huaynate, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Superhero stat categories and overall rankings.">
+  <title>Stats | Superhero Stats</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="styles/main.css" rel="stylesheet">
+</head>
+<body class="page-interior">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">&#9733;</span> Superhero <span class="brand-accent">Stats</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="heroesMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Heroes</a>
+          <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="heroesMenu">
+            <li><a class="dropdown-item" href="heroes.html">All Heroes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item dd-marvel" href="marvel.html">Marvel Heroes</a></li>
+            <li><a class="dropdown-item dd-dc" href="dc.html">DC Heroes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="stats.html">Stats</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Stats</li>
+      </ol>
+    </nav>
+    <h1>Stats</h1>
+    <p class="lead mb-0">What each category measures, and how all ten heroes rank.</p>
+  </div>
+</div>
+
+<main class="container py-4 py-lg-5">
+  <div class="row g-4">
+    <section class="col-lg-8">
+      <p>Superhero Stats uses five categories to describe the abilities of each character. These categories give
+        a simple, consistent way to organize information and compare very different heroes.</p>
+      <h2 class="h3 mt-4">Stat Categories</h2>
+      <div class="row g-3 mb-4"><div class="col-sm-6 col-xl-4 d-flex"><div class="card stat-card w-100"><div class="card-body">
+          <h3 class="h5"><span class="dot bar-strength"></span>Strength</h3><p class="mb-0 small">Physical power and lifting ability. A 100 can move mountains; a 40 is a trained human athlete.</p></div></div></div><div class="col-sm-6 col-xl-4 d-flex"><div class="card stat-card w-100"><div class="card-body">
+          <h3 class="h5"><span class="dot bar-speed"></span>Speed</h3><p class="mb-0 small">How fast a hero moves and reacts. Flight and super speed score highest.</p></div></div></div><div class="col-sm-6 col-xl-4 d-flex"><div class="card stat-card w-100"><div class="card-body">
+          <h3 class="h5"><span class="dot bar-durability"></span>Durability</h3><p class="mb-0 small">How much punishment a hero can take before going down.</p></div></div></div><div class="col-sm-6 col-xl-4 d-flex"><div class="card stat-card w-100"><div class="card-body">
+          <h3 class="h5"><span class="dot bar-intelligence"></span>Intelligence</h3><p class="mb-0 small">Knowledge, reasoning and problem-solving, including science, strategy and detective work.</p></div></div></div><div class="col-sm-6 col-xl-4 d-flex"><div class="card stat-card w-100"><div class="card-body">
+          <h3 class="h5"><span class="dot bar-combat"></span>Combat</h3><p class="mb-0 small">Fighting skill and battle experience, separate from raw power.</p></div></div></div></div>
+      <h2 class="h3">Overall Rankings</h2>
+      <p>Heroes are ranked by their total score out of 500. Click a name to see that hero's profile.</p>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle stats-table">
+          <caption>All ratings use this site's own 0&ndash;100 scale.</caption>
+          <thead class="table-dark"><tr><th scope="col">#</th><th scope="col">Hero</th><th scope="col">Publisher</th><th scope="col">Strength</th><th scope="col">Speed</th><th scope="col">Durability</th><th scope="col">Intelligence</th><th scope="col">Combat</th><th scope="col">Total</th></tr></thead>
+          <tbody><tr><td>1</td><td><a href="dc-heroes/superman.html">Superman</a></td><td><span class="pub-tag pub-dc">DC</span></td><td>100</td><td>100</td><td>100</td><td>95</td><td>90</td><td class="fw-bold">485</td></tr><tr><td>2</td><td><a href="marvel.html#thor">Thor</a></td><td><span class="pub-tag pub-marvel">Marvel</span></td><td>98</td><td>85</td><td>98</td><td>90</td><td>100</td><td class="fw-bold">471</td></tr><tr><td>3</td><td><a href="dc.html#wonder-woman">Wonder Woman</a></td><td><span class="pub-tag pub-dc">DC</span></td><td>95</td><td>80</td><td>95</td><td>85</td><td>100</td><td class="fw-bold">455</td></tr><tr><td>4</td><td><a href="marvel.html#iron-man">Iron Man</a></td><td><span class="pub-tag pub-marvel">Marvel</span></td><td>80</td><td>75</td><td>80</td><td>100</td><td>70</td><td class="fw-bold">405</td></tr><tr><td>5</td><td><a href="marvel-heroes/spider-man.html">Spider-Man</a></td><td><span class="pub-tag pub-marvel">Marvel</span></td><td>75</td><td>70</td><td>60</td><td>85</td><td>80</td><td class="fw-bold">370</td></tr><tr><td>6</td><td><a href="marvel.html#hulk">Hulk</a></td><td><span class="pub-tag pub-marvel">Marvel</span></td><td>100</td><td>60</td><td>100</td><td>40</td><td>70</td><td class="fw-bold">370</td></tr><tr><td>7</td><td><a href="dc.html#green-lantern">Green Lantern</a></td><td><span class="pub-tag pub-dc">DC</span></td><td>70</td><td>75</td><td>75</td><td>70</td><td>75</td><td class="fw-bold">365</td></tr><tr><td>8</td><td><a href="dc.html#the-flash">The Flash</a></td><td><span class="pub-tag pub-dc">DC</span></td><td>45</td><td>100</td><td>55</td><td>85</td><td>65</td><td class="fw-bold">350</td></tr><tr><td>9</td><td><a href="marvel.html#captain-america">Captain America</a></td><td><span class="pub-tag pub-marvel">Marvel</span></td><td>55</td><td>45</td><td>50</td><td>75</td><td>95</td><td class="fw-bold">320</td></tr><tr><td>10</td><td><a href="dc-heroes/batman.html">Batman</a></td><td><span class="pub-tag pub-dc">DC</span></td><td>40</td><td>35</td><td>45</td><td>100</td><td>100</td><td class="fw-bold">320</td></tr></tbody>
+        </table>
+      </div>
+      <p class="small text-secondary">These statistics are a simple rating system created for this website. They are
+        meant to help visitors compare characters, not to settle every comic-book debate.</p>
+    </section>
+    <aside class="col-lg-4">
+<div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Category leaders</h2>
+    <ul class="side-list"><li><strong>Strength:</strong> Hulk, Superman (100)</li><li><strong>Speed:</strong> Superman, The Flash (100)</li><li><strong>Durability:</strong> Hulk, Superman (100)</li><li><strong>Intelligence:</strong> Iron Man, Batman (100)</li><li><strong>Combat:</strong> Thor, Batman, Wonder Woman (100)</li></ul>
+  </div>
+</div><div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Marvel vs DC</h2>
+    <p class="small mb-1">Average total score per hero:</p><p class="mb-1"><span class="pub-tag pub-marvel">Marvel</span> 387</p><p><span class="pub-tag pub-dc">DC</span> 395</p><a href="compare.html" class="small">Run your own matchup &rarr;</a>
+  </div>
+</div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer page-footer">
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Peter Huaynate
+      <span class="sep" aria-hidden="true">|</span> <a href="terms.html">Terms of Use</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="privacy.html">Privacy Statement</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="contact.html">Contact</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JavaScript bundle (includes Popper for the dropdown) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>

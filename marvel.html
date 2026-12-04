@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Peter Huaynate, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profiles and stats for Marvel superheroes.">
+  <title>Marvel Heroes | Superhero Stats</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="styles/main.css" rel="stylesheet">
+</head>
+<body class="page-interior theme-marvel">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">&#9733;</span> Superhero <span class="brand-accent">Stats</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" id="heroesMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Heroes</a>
+          <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="heroesMenu">
+            <li><a class="dropdown-item" href="heroes.html">All Heroes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item dd-marvel active" href="marvel.html">Marvel Heroes</a></li>
+            <li><a class="dropdown-item dd-dc" href="dc.html">DC Heroes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="stats.html">Stats</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="heroes.html">Heroes</a></li><li class="breadcrumb-item active" aria-current="page">Marvel Heroes</li>
+      </ol>
+    </nav>
+    <h1>Marvel Heroes</h1>
+    <p class="lead mb-0">Profiles and statistics for five of Marvel's best-known heroes.</p>
+  </div>
+</div>
+
+<main class="container py-4 py-lg-5">
+  <div class="row g-4">
+    <section class="col-lg-8">
+      <p>Marvel Comics has created many superheroes with different powers, abilities and personalities. This page highlights a selection of Marvel heroes, from a teenager from Queens to a literal god of thunder.</p>
+      <p>Each hero below is rated on five categories: strength, speed, durability, intelligence and combat ability.</p>
+      <div class="row g-4 mt-1">
+<div class="col-12 col-md-6 col-xl-4 d-flex" id="spider-man">
+  <article class="card hero-card w-100">
+    <img src="images/spider-man.webp" class="card-img-top hero-img" alt="Spider-Man, the Marvel superhero">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-start mb-1">
+        <h3 class="card-title h4 mb-0">Spider-Man</h3><span class="pub-tag pub-marvel">Marvel</span>
+      </div>
+      <p class="text-secondary small mb-3">Peter Parker</p>
+      <p class="card-text">A science-loving teenager from Queens who gained the proportional strength and reflexes of a spider, and learned that great power comes with great responsibility.</p>
+<p class="small text-secondary mb-3"><strong>Powers:</strong> Wall-crawling, spider-sense, super agility, web-shooters</p>
+      <div class="mb-3">
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Strength</span><span class="fw-bold">75</span></div>
+  <div class="progress" role="progressbar" aria-label="Spider-Man Strength" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-strength" style="width: 75%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Speed</span><span class="fw-bold">70</span></div>
+  <div class="progress" role="progressbar" aria-label="Spider-Man Speed" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-speed" style="width: 70%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Durability</span><span class="fw-bold">60</span></div>
+  <div class="progress" role="progressbar" aria-label="Spider-Man Durability" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-durability" style="width: 60%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Intelligence</span><span class="fw-bold">85</span></div>
+  <div class="progress" role="progressbar" aria-label="Spider-Man Intelligence" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-intelligence" style="width: 85%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Combat</span><span class="fw-bold">80</span></div>
+  <div class="progress" role="progressbar" aria-label="Spider-Man Combat" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-combat" style="width: 80%"></div>
+  </div>
+</div>
+      </div>
+      <a href="marvel-heroes/spider-man.html" class="btn btn-hero mt-auto">Full Profile</a>
+    </div>
+  </article>
+</div>
+<div class="col-12 col-md-6 col-xl-4 d-flex" id="iron-man">
+  <article class="card hero-card w-100">
+    <img src="images/ironman.webp" class="card-img-top hero-img" alt="Iron Man, the Marvel superhero">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-start mb-1">
+        <h3 class="card-title h4 mb-0">Iron Man</h3><span class="pub-tag pub-marvel">Marvel</span>
+      </div>
+      <p class="text-secondary small mb-3">Tony Stark</p>
+      <p class="card-text">A genius inventor who built his first armored suit to escape captivity, then kept upgrading it into one of the most powerful weapons on Earth.</p>
+<p class="small text-secondary mb-3"><strong>Powers:</strong> Powered armor, flight, repulsor blasts, genius-level engineering</p>
+      <div class="mb-3">
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Strength</span><span class="fw-bold">80</span></div>
+  <div class="progress" role="progressbar" aria-label="Iron Man Strength" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-strength" style="width: 80%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Speed</span><span class="fw-bold">75</span></div>
+  <div class="progress" role="progressbar" aria-label="Iron Man Speed" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-speed" style="width: 75%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Durability</span><span class="fw-bold">80</span></div>
+  <div class="progress" role="progressbar" aria-label="Iron Man Durability" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-durability" style="width: 80%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Intelligence</span><span class="fw-bold">100</span></div>
+  <div class="progress" role="progressbar" aria-label="Iron Man Intelligence" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-intelligence" style="width: 100%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Combat</span><span class="fw-bold">70</span></div>
+  <div class="progress" role="progressbar" aria-label="Iron Man Combat" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-combat" style="width: 70%"></div>
+  </div>
+</div>
+      </div>
+      <a href="compare.html?a=iron-man" class="btn btn-outline-dark mt-auto">Compare Iron Man</a>
+    </div>
+  </article>
+</div>
+<div class="col-12 col-md-6 col-xl-4 d-flex" id="captain-america">
+  <article class="card hero-card w-100">
+    <img src="images/captainamerica.webp" class="card-img-top hero-img" alt="Captain America, the Marvel superhero">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-start mb-1">
+        <h3 class="card-title h4 mb-0">Captain America</h3><span class="pub-tag pub-marvel">Marvel</span>
+      </div>
+      <p class="text-secondary small mb-3">Steve Rogers</p>
+      <p class="card-text">A frail volunteer transformed into a peak-human soldier by the Super-Soldier Serum. His real power is leadership: heroes follow him.</p>
+<p class="small text-secondary mb-3"><strong>Powers:</strong> Peak human strength and stamina, master tactician, vibranium shield</p>
+      <div class="mb-3">
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Strength</span><span class="fw-bold">55</span></div>
+  <div class="progress" role="progressbar" aria-label="Captain America Strength" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-strength" style="width: 55%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Speed</span><span class="fw-bold">45</span></div>
+  <div class="progress" role="progressbar" aria-label="Captain America Speed" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-speed" style="width: 45%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Durability</span><span class="fw-bold">50</span></div>
+  <div class="progress" role="progressbar" aria-label="Captain America Durability" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-durability" style="width: 50%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Intelligence</span><span class="fw-bold">75</span></div>
+  <div class="progress" role="progressbar" aria-label="Captain America Intelligence" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-intelligence" style="width: 75%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Combat</span><span class="fw-bold">95</span></div>
+  <div class="progress" role="progressbar" aria-label="Captain America Combat" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-combat" style="width: 95%"></div>
+  </div>
+</div>
+      </div>
+      <a href="compare.html?a=captain-america" class="btn btn-outline-dark mt-auto">Compare Captain America</a>
+    </div>
+  </article>
+</div>
+<div class="col-12 col-md-6 col-xl-4 d-flex" id="thor">
+  <article class="card hero-card w-100">
+    <img src="images/thor.webp" class="card-img-top hero-img" alt="Thor, the Marvel superhero">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-start mb-1">
+        <h3 class="card-title h4 mb-0">Thor</h3><span class="pub-tag pub-marvel">Marvel</span>
+      </div>
+      <p class="text-secondary small mb-3">Thor Odinson</p>
+      <p class="card-text">The Asgardian god of thunder. With his enchanted hammer he can summon storms, fly between worlds and trade blows with almost anyone.</p>
+<p class="small text-secondary mb-3"><strong>Powers:</strong> Godly strength, weather and lightning control, the hammer Mjolnir</p>
+      <div class="mb-3">
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Strength</span><span class="fw-bold">98</span></div>
+  <div class="progress" role="progressbar" aria-label="Thor Strength" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-strength" style="width: 98%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Speed</span><span class="fw-bold">85</span></div>
+  <div class="progress" role="progressbar" aria-label="Thor Speed" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-speed" style="width: 85%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Durability</span><span class="fw-bold">98</span></div>
+  <div class="progress" role="progressbar" aria-label="Thor Durability" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-durability" style="width: 98%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Intelligence</span><span class="fw-bold">90</span></div>
+  <div class="progress" role="progressbar" aria-label="Thor Intelligence" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-intelligence" style="width: 90%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Combat</span><span class="fw-bold">100</span></div>
+  <div class="progress" role="progressbar" aria-label="Thor Combat" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-combat" style="width: 100%"></div>
+  </div>
+</div>
+      </div>
+      <a href="compare.html?a=thor" class="btn btn-outline-dark mt-auto">Compare Thor</a>
+    </div>
+  </article>
+</div>
+<div class="col-12 col-md-6 col-xl-4 d-flex" id="hulk">
+  <article class="card hero-card w-100">
+    <img src="images/hulk.webp" class="card-img-top hero-img" alt="Hulk, the Marvel superhero">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-start mb-1">
+        <h3 class="card-title h4 mb-0">Hulk</h3><span class="pub-tag pub-marvel">Marvel</span>
+      </div>
+      <p class="text-secondary small mb-3">Bruce Banner</p>
+      <p class="card-text">A brilliant physicist changed by gamma radiation. The angrier the Hulk gets, the stronger he becomes, with no known upper limit.</p>
+<p class="small text-secondary mb-3"><strong>Powers:</strong> Limitless strength that grows with anger, rapid healing</p>
+      <div class="mb-3">
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Strength</span><span class="fw-bold">100</span></div>
+  <div class="progress" role="progressbar" aria-label="Hulk Strength" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-strength" style="width: 100%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Speed</span><span class="fw-bold">60</span></div>
+  <div class="progress" role="progressbar" aria-label="Hulk Speed" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-speed" style="width: 60%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Durability</span><span class="fw-bold">100</span></div>
+  <div class="progress" role="progressbar" aria-label="Hulk Durability" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-durability" style="width: 100%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Intelligence</span><span class="fw-bold">40</span></div>
+  <div class="progress" role="progressbar" aria-label="Hulk Intelligence" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-intelligence" style="width: 40%"></div>
+  </div>
+</div>
+<div class="stat-row">
+  <div class="d-flex justify-content-between"><span>Combat</span><span class="fw-bold">70</span></div>
+  <div class="progress" role="progressbar" aria-label="Hulk Combat" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bar-combat" style="width: 70%"></div>
+  </div>
+</div>
+      </div>
+      <a href="compare.html?a=hulk" class="btn btn-outline-dark mt-auto">Compare Hulk</a>
+    </div>
+  </article>
+</div>
+      </div>
+    </section>
+    <aside class="col-lg-4">
+<div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Marvel category leaders</h2>
+    <ul class="side-list"><li><strong>Strength:</strong> <a href="#hulk">Hulk</a> (100)</li><li><strong>Speed:</strong> <a href="#thor">Thor</a> (85)</li><li><strong>Durability:</strong> <a href="#hulk">Hulk</a> (100)</li><li><strong>Intelligence:</strong> <a href="#iron-man">Iron Man</a> (100)</li><li><strong>Combat:</strong> <a href="#thor">Thor</a> (100)</li></ul>
+  </div>
+</div><div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Reading the stats</h2>
+    <p class="small">Every stat is rated from 0 to 100 on this site's own scale.</p><ul class="stat-key"><li><span class="dot bar-strength"></span><strong>Strength</strong> &ndash; physical power</li><li><span class="dot bar-speed"></span><strong>Speed</strong> &ndash; movement and reflexes</li><li><span class="dot bar-durability"></span><strong>Durability</strong> &ndash; taking damage</li><li><span class="dot bar-intelligence"></span><strong>Intelligence</strong> &ndash; reasoning and know-how</li><li><span class="dot bar-combat"></span><strong>Combat</strong> &ndash; fighting skill</li></ul><a href="stats.html" class="small">How the ratings work &rarr;</a>
+  </div>
+</div><div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Try DC</h2>
+    <p class="small mb-2">See how the other side stacks up.</p><a href="dc.html" class="btn btn-sm btn-outline-dark">DC Heroes &rarr;</a>
+  </div>
+</div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer page-footer">
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Peter Huaynate
+      <span class="sep" aria-hidden="true">|</span> <a href="terms.html">Terms of Use</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="privacy.html">Privacy Statement</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="contact.html">Contact</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JavaScript bundle (includes Popper for the dropdown) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
