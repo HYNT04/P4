@@ -1,107 +1,169 @@
 <!DOCTYPE html>
+<!-- DEVELOPER: Peter Huaynate, IS117-003, Fall 2026 -->
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My First Bootstrap Page</title>
-    <!-- CSS only -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-          crossorigin="anonymous">
-    <link href="css/main.css" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Superhero Stats.">
+  <title>Contact | Superhero Stats</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="styles/main.css" rel="stylesheet">
 </head>
-<body>
-<div class="container-fluid">
-    <div class="row">
-            <nav class="navbar navbar-expand-md
-                    justify-content-start
-                    bg-dark navbar-dark
-                    col-12">
+<body class="page-interior">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">&#9733;</span> Superhero <span class="brand-accent">Stats</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="heroesMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Heroes</a>
+          <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="heroesMenu">
+            <li><a class="dropdown-item" href="heroes.html">All Heroes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item dd-marvel" href="marvel.html">Marvel Heroes</a></li>
+            <li><a class="dropdown-item dd-dc" href="dc.html">DC Heroes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="stats.html">Stats</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
 
-                <!-- Brand -->
-                <a class="navbar-brand" href="#">Logo</a>
-                <!-- Responsive Button for the smaller menu -->
-                <button class="navbar-toggler" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav">
-                        <!-- Links -->
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <!-- Dropdown -->
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbardrop"
-                               data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Heroes
-                            </a>
-                            <div class="dropdown-menu">
-                                <a class="dropdown-item" href="marvel.html">Marvel Heroes</a>
-                                <a class="dropdown-item" href="dc.html">DC Heroes</a>
-                            </div>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="stats.html">Stats</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="compare.html">Compare</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-        <div class="container">
-          <div class="row">
-            <form action="">
-                <div class="form-group">
-                    <label for="firstname">First Name:</label>
-                    <input type="text" class="form-control" id="firstname"
-                           placeholder="First name" name="firstname">
-                </div>
-                <div class="form-group">
-                    <label for="lastname">Last Name:</label>
-                    <input type="text" class="form-control" id="lastname"
-                           placeholder="Last name" name="lastname">
-                </div>
-                <div class="form-group">
-                    <label for="email">Email:</label>
-                    <input type="email" class="form-control" id="email"
-                           placeholder="Enter email" name="email">
-                </div>
-                <div class="form-group form-check">
-                    <label class="form-check-label">
-                        <input class="form-check-input"
-                               type="checkbox" name="subscribe"> Subscribe
-                    </label>
-                </div>
-                <button type="submit" class="btn btn-primary">Submit</button>
-            </form>
-        </row>
-</div>
-        </div>
- <footer class="footer page-footer font-small ">
-     <div class="container">
-        <div class="row">
-            <span class="text-muted">&copy; Peter Huaynate, 2026 |  Terms Of Use  |  Privacy Statement</span>
-        </div>
-     </div>
-  </footer>
+<div class="page-title">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+      </ol>
+    </nav>
+    <h1>Contact Us</h1>
+    <p class="lead mb-0">Questions, comments, corrections, or hero suggestions.</p>
+  </div>
 </div>
 
+<main class="container py-4 py-lg-5">
+  <div class="row g-4">
+    <section class="col-lg-8">
+      <p>Have a question, a comment, a correction, or a hero you'd like to see added? Fill out the form below.
+        Fields marked <span class="req">*</span> are required.</p>
+      <div class="alert alert-success d-none" id="thanks" role="status">
+        <strong>Thanks!</strong> Your message has been received. (This is a class project, so messages are not actually sent.)
+      </div>
+      <form id="contactForm" class="card contact-form needs-validation" action="#" method="post" novalidate>
+        <div class="card-body p-4">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Name <span class="req">*</span></label>
+              <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email <span class="req">*</span></label>
+              <input type="email" class="form-control" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="subject" class="form-label">Subject <span class="req">*</span></label>
+              <select class="form-select" id="subject" name="subject" required>
+                <option value="" selected disabled>Choose one...</option>
+                <option>Question</option>
+                <option>Comment</option>
+                <option>Correction</option>
+                <option>Hero suggestion</option>
+              </select>
+              <div class="invalid-feedback">Please choose a subject.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="favorite" class="form-label">Favorite hero on the site</label>
+              <select class="form-select" id="favorite" name="favorite">
+                <option value="">No favorite</option><option value="Spider-Man">Spider-Man</option><option value="Iron Man">Iron Man</option><option value="Captain America">Captain America</option><option value="Thor">Thor</option><option value="Hulk">Hulk</option><option value="Superman">Superman</option><option value="Batman">Batman</option><option value="Wonder Woman">Wonder Woman</option><option value="The Flash">The Flash</option><option value="Green Lantern">Green Lantern</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="suggestion" class="form-label">Hero you'd like us to add</label>
+              <input type="text" class="form-control" id="suggestion" name="suggestion" placeholder="e.g. Black Panther">
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">Message <span class="req">*</span></label>
+              <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="updates" name="updates">
+                <label class="form-check-label" for="updates">Email me when new heroes are added</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-hero btn-lg">Submit Message</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+    <aside class="col-lg-4">
+<div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">What to write about</h2>
+    <ul class="side-list"><li>Questions about a hero or a rating</li><li>Comments on the site</li><li>Corrections to facts or stats</li><li>Heroes you want added next</li></ul>
+  </div>
+</div><div class="card side-card mb-4 ">
+  <div class="card-body">
+    <h2 class="h5 side-title">Response time</h2>
+    <p class="small mb-0">We read every message and usually reply within a few days.</p>
+  </div>
+</div>
+    </aside>
+  </div>
+</main>
 
-    <!-- Javascript Bundle with Popper -->
+<footer class="footer page-footer">
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Peter Huaynate
+      <span class="sep" aria-hidden="true">|</span> <a href="terms.html">Terms of Use</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="privacy.html">Privacy Statement</a>
+      <span class="sep" aria-hidden="true">|</span> <a href="contact.html">Contact</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JavaScript bundle (includes Popper for the dropdown) -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous">
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script>
+  // Bootstrap form validation; shows a thank-you message instead of sending
+  const form = document.getElementById("contactForm");
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (!form.checkValidity()) {
+      form.classList.add("was-validated");
+      return;
+    }
+    form.reset();
+    form.classList.remove("was-validated");
+    const thanks = document.getElementById("thanks");
+    thanks.classList.remove("d-none");
+    thanks.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
 </script>
-
 </body>
 </html>
